@@ -19,14 +19,16 @@ export default function Home() {
 function HeroSection() {
   return (
     <section className="sticky top-0 z-0 flex h-screen items-center justify-center overflow-hidden px-6 text-white">
-      <Image
-        src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=2400&q=85"
-        alt="Vista panoramica de una ciudad al atardecer"
-        fill
-        priority
-        sizes="100vw"
-        className="object-cover"
-      />
+      <div className="absolute inset-0">
+        <Image
+          src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=2400&q=85"
+          alt="Vista panoramica de una ciudad al atardecer"
+          fill
+          priority
+          sizes="100vw"
+          className="object-cover"
+        />
+      </div>
       <div className="absolute inset-0 bg-black/50" />
       <div className="absolute inset-0 bg-gradient-to-b from-black/30 via-black/10 to-black/45" />
 
